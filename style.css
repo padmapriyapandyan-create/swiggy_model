@@ -1,0 +1,219 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.full-page{
+    background-color: rgb(235, 95, 42);
+    position:relative;
+}
+.nav-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(235, 95, 42);
+}
+.swiggy-logo img{
+    margin-left: 100px;
+    margin-top: 30px;
+    width: 120px;
+    height: 40px;
+}
+.nav-links{
+    margin-top: 30px;
+    margin-right: 100px;
+    display:flex;
+    align-items:center;
+    gap:25px;
+}
+.nav-links a{
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+}
+.get-app{
+    border:1px solid white;
+    padding:14px 24px;
+    border-radius:15px;
+}
+.signin-btn{
+    background:black;
+    padding:14px 28px;
+    border-radius:15px;
+}
+.left-img{
+    position:absolute;
+    left:0;
+    top:120px;
+    width:220px;
+}
+
+.right-img{
+    position:absolute;
+    right:0;
+    top:120px;
+    width:220px;
+}
+
+
+.full-page-content{
+    margin-top:120px;
+    text-align:center;
+}
+.full-page-content h1{
+    color:white;
+    font-size:50px;
+    font-weight:700;
+}
+.search-container{
+    display: flex;
+    margin-top:40px;
+    justify-content:center;
+    gap:20px;
+}
+.location-box,.search-box{
+    width:350px;
+    background:white;
+    padding:22px;
+    border-radius:20px;
+    align-items:center;
+    gap:10px;
+}
+.location-box input,.search-box input{
+    border:none;
+    outline: none;
+    width:100%;
+    font-size:18px;
+}
+
+.card-img{
+    margin-left: 100px;
+    display: flex;
+    width: 350px;
+    height: 350px;
+}
+.foodImg-h1{
+    margin-top: 100px;
+    margin-bottom: 30px;
+    margin-left: 100px ;
+}
+.food-imgs1{
+    margin-left: 100px ;
+    display: flex;
+}
+.food-imgs1 img{
+    width: 180px;
+    height: 180px;
+}
+.food-imgs2{
+    margin-left: 100px;
+    display: flex;
+}
+.food-imgs2 img{
+    width: 180px;
+    height: 180px;
+}
+
+.groceries{
+    display: flex;
+    gap: 30px;
+    margin-left: 100px;
+}
+.groceries .food-img img{
+    width: 150px;
+    height: 180px;
+    margin-bottom: 10px;
+}
+.food-img h5{
+    text-align: center;
+}
+
+.restaurant-card{
+            border: none;
+            border-radius: 15px;
+            overflow: hidden;
+            transition: 0.3s;
+            cursor: pointer;
+        }
+
+.restaurant-card:hover{
+    transform: translateY(-8px);
+}
+
+.image-wrapper{
+    position: relative;
+}
+
+.restaurant-name{
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+    text-shadow: 0 0 5px rgba(0,0,0,0.5);
+}
+
+.rating{
+    color: #16a34a;
+    font-weight: bold;
+}
+
+.offer{
+    background: #4fa375;
+    color: white;
+    padding: 6px 10px;
+    border-radius: 5px;
+    font-size: 14px;
+}
+.bank-offer{
+    background: #d2f8e5;
+    color: #4fa375;
+    padding: 6px 10px;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.upi-offer{
+    color: #4d35ae;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+#appImg{
+    margin-left: 100px;
+}
+#appImg img{
+    width: 1110px;
+    height: 200px;
+}
+
+.cities{
+    margin-left: 100px;
+    margin-top: 30px;
+    margin-right: 100px;
+    display:flex;
+    align-items:center;
+    gap:25px;
+}
+.cities a{
+    text-decoration: none;
+    color: rgb(66,68,74);
+    font-size: 15px;
+}
+.city{
+    text-align: center;
+    border:1px solid rgb(217,218,219);
+    width: 350px;
+    padding:10px 15px;
+    border-radius:15px;
+}
+footer{
+    margin-left: 100px;
+    display: flex;
+    gap: 30px;
+    margin-top: 50px;
+}
+.footer-img{
+    gap: 20px;
+    display: flex;
+}
